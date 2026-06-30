@@ -1,0 +1,40 @@
+canonical_identifier: bkk:krp/KR5c0056/ZTDZ/v1
+canonical_location: https://kanripo.org/bkk/KR5c0056/ZTDZ/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 上清丹天三氣玉皇六辰飛綱司命大籙
+  date: '2015-08-29 00:17:29.377388'
+  source:
+    repository: kanripo
+    path: KR5c0056
+  image_base_urls:
+    SJB: http://img.kanripo.org/daoist/ztdz/
+    CK-KZ: http://img.kanripo.org/daoist/dzjy/CK-KZ/
+    YP-C: http://img.kanripo.org/daoist/dzjy/JY-C/
+    HFL: http://img.kanripo.org/daoist/ztdz/
+    WYG: http://img.kanripo.org/general/skqs/wyg/
+  edition:
+    short: ZTDZ
+    label: 【正統道藏・三家本】
+entity_encoding:
+  identifier: bkk:encoding/kanripo-pua-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR5c0056_000-ZTDZ.yaml, hash: 'sha256:66b10d738b66d9addbfa3e77b6bfa2ea660caa811eba785e265174ff88269d22'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR5c0056_000-ZTDZ.markers.yaml, hash: 'sha256:51bf0d895ebdf83e2970fbab02b9f67640056f3f37050dd5a71709db83af3ea3'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR5c0056_SJB_000-110683b
+    span:
+    - body
+    - 0
+    - 1557
+  label: juan 000
+  type: section
+  level: 1
+hash: sha256:a9c5cc41e2244c80ccf67eaef6c94ceb23e98164205da0cf3af71e0f2b071812
